@@ -1,2 +1,3 @@
 # MiPrimerRepositorio.
-&amp;#39;Repositorio creado en la materia Cultura Digital
+Este es mi primer repositorio en GitHub para Cultura Digital
+
